@@ -2,7 +2,7 @@
   "schema_version": 1,
   "upstream": "sub-store-org/Sub-Store",
   "branch": "master",
-  "upstream_commit": "838bf242e83d0ef0c252a7fb02370baf6979dd11",
+  "upstream_commit": "99bddddd5adfd42725dad2381f0fbd040b1451d9",
   "mode": "merge-upstream",
-  "checked_at": "2026-12-04T07:56:29.379Z"
+  "checked_at": "2026-12-04T20:52:04.421Z"
 }
