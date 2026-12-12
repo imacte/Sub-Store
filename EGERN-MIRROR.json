@@ -2,7 +2,7 @@
   "schema_version": 2,
   "upstream": "sub-store-org/Sub-Store",
   "tag": "2.44.49",
-  "source_commit": "5ff33b4c5443eaf30137acb8ed74d7862a359446",
+  "source_commit": "bcca36e8c184353d384491e3d18aa6e1322a5212",
   "assets": [
     {
       "name": "sub-store-1.min.js",
