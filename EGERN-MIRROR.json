@@ -1,29 +1,29 @@
 {
   "schema_version": 2,
   "upstream": "sub-store-org/Sub-Store",
-  "tag": "2.44.51",
-  "source_commit": "aa7f383d9dd579bf40e2b28b7bf3adbec0f98270",
+  "tag": "2.44.52",
+  "source_commit": "6c554e79655b1fcf34db5ab407bd01e235a0f54d",
   "assets": [
     {
       "name": "sub-store-1.min.js",
-      "path": "release/2.44.51/sub-store-1.min.js",
-      "source": "https://github.com/sub-store-org/Sub-Store/releases/download/2.44.51/sub-store-1.min.js",
-      "sourceDigest": "sha256:2e2a93025aa61b95881c8c644d92f5e6cb036bf5811e9639a7d44361d3ef57b0",
-      "sha256": "sha256:2e2a93025aa61b95881c8c644d92f5e6cb036bf5811e9639a7d44361d3ef57b0"
+      "path": "release/2.44.52/sub-store-1.min.js",
+      "source": "https://github.com/sub-store-org/Sub-Store/releases/download/2.44.52/sub-store-1.min.js",
+      "sourceDigest": "sha256:35b1c075ee820862eeb471c969a688bf426312630bcbd06f05df257d0fcdf4b3",
+      "sha256": "sha256:35b1c075ee820862eeb471c969a688bf426312630bcbd06f05df257d0fcdf4b3"
     },
     {
       "name": "sub-store-0.min.js",
-      "path": "release/2.44.51/sub-store-0.min.js",
-      "source": "https://github.com/sub-store-org/Sub-Store/releases/download/2.44.51/sub-store-0.min.js",
-      "sourceDigest": "sha256:a64d0ac3edfe5ac3d0337b5ff55db6df86d15e5364f8c5370c4f73fb720e5938",
-      "sha256": "sha256:a64d0ac3edfe5ac3d0337b5ff55db6df86d15e5364f8c5370c4f73fb720e5938"
+      "path": "release/2.44.52/sub-store-0.min.js",
+      "source": "https://github.com/sub-store-org/Sub-Store/releases/download/2.44.52/sub-store-0.min.js",
+      "sourceDigest": "sha256:0077b31ea84355fd0d99bac734c4e6d2deebc405b9651ce5366df281159335ec",
+      "sha256": "sha256:0077b31ea84355fd0d99bac734c4e6d2deebc405b9651ce5366df281159335ec"
     },
     {
       "name": "cron-sync-artifacts.min.js",
-      "path": "release/2.44.51/cron-sync-artifacts.min.js",
-      "source": "https://github.com/sub-store-org/Sub-Store/releases/download/2.44.51/cron-sync-artifacts.min.js",
-      "sourceDigest": "sha256:5e7e2bb288f0408564e745610c2a8bb4a4a41f96085e98941399201952388010",
-      "sha256": "sha256:5e7e2bb288f0408564e745610c2a8bb4a4a41f96085e98941399201952388010"
+      "path": "release/2.44.52/cron-sync-artifacts.min.js",
+      "source": "https://github.com/sub-store-org/Sub-Store/releases/download/2.44.52/cron-sync-artifacts.min.js",
+      "sourceDigest": "sha256:283d432e6e69d70491049d5db792bdb63355cd840aea4175ca34a1eca023b4e4",
+      "sha256": "sha256:283d432e6e69d70491049d5db792bdb63355cd840aea4175ca34a1eca023b4e4"
     }
   ],
   "update_policy": "Stable releases checked every six hours; assets are verified before module URLs are published."
