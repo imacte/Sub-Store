@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "upstream": "sub-store-org/Sub-Store",
-  "base_commit": "0b436e40fbdb54a61c675bafb8c69fc0a5569e28",
+  "base_commit": "478aebb963d8a378760a23dab24e62f02378ce08",
   "role": "subscription-manager",
   "releases": [
     {
-      "tag": "2.45.0",
+      "tag": "2.46.0",
       "assets": [
         {
-          "path": "release/2.45.0/sub-store-1.min.js",
-          "sha256": "sha256:a13db0e43c057a46b94cd3e63186511a4e42c01ca696a28fe640ef13efcec9da"
+          "path": "release/2.46.0/sub-store-1.min.js",
+          "sha256": "sha256:810a889aa90cd25d89b8612a19e418d7c5c1c49d06025ce51faf66d397fe4db8"
         },
         {
-          "path": "release/2.45.0/sub-store-0.min.js",
-          "sha256": "sha256:3c113253fed90c94accbc7b29e9e6fe550da405917132e699e5fc063fc460285"
+          "path": "release/2.46.0/sub-store-0.min.js",
+          "sha256": "sha256:d5d3cde4627f9ef07384195ddddf6d7624f513f656488d102776c8adcf01a576"
         },
         {
-          "path": "release/2.45.0/cron-sync-artifacts.min.js",
-          "sha256": "sha256:b3164026f092d28a4f82c6d5d88f1bb44f7752046430f9a425d2a1c5255762fb"
+          "path": "release/2.46.0/cron-sync-artifacts.min.js",
+          "sha256": "sha256:5ffb02df46bc89d0d8b7dee13e10835bd6e06436b51f264693b3e23c7eb4bb73"
         }
       ]
     }
@@ -25,8 +25,8 @@
   "managed_paths": [
     "EGERN-MIRROR.json",
     "config/Surge.sgmodule",
-    "release/2.45.0/cron-sync-artifacts.min.js",
-    "release/2.45.0/sub-store-0.min.js",
-    "release/2.45.0/sub-store-1.min.js"
+    "release/2.46.0/cron-sync-artifacts.min.js",
+    "release/2.46.0/sub-store-0.min.js",
+    "release/2.46.0/sub-store-1.min.js"
   ]
 }
